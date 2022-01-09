@@ -1,5 +1,3 @@
-Welcome to the grace-james-wedding wiki!
-
 Current objective of this project is to creat a website through react which will allow for rsvp for wedding invites.
 
 Later it might also have some information pages and photo uploads.
