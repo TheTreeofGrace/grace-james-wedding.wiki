@@ -2,7 +2,9 @@ Current objective of this project is to creat a website through react which will
 
 Later it might also have some information pages and photo uploads.
 
-We will follow the trunk based version control strategy.
+We will follow Kanban in order to be able to work independently.
+
+We will follow the trunk based version control strategy. All code will need to be merged through a Pull Request which will need to be peer reviewed and approved.
 
 We will be using latest version of node 14.
 
